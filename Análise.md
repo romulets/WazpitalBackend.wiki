@@ -2,15 +2,34 @@
 
 **1.1. Para quem é o sistema?**
 
+O Sistema é para toda pessoa que utiliza serviços hospitalares 24 horas (pronto-socorro).
+
 **1.2. Que problemas ele resolverá?**
+
+Com esse sistema, a distribuição de pessoas que estão em hospital será equalizada. Tomando em consideração distância e lotação de um hospital, o usuário evitará filas e será atendido em menor tempo.
 
 **1.3. Onde ele será utilizado?**
 
+O plano geográfico é de inicialmente, em fase beta, funcionar apenas em Curitiba e região metropolitana. Após essa fase, estender para grandes capitais, onde é fácil de obter localização de hospitais e existe usuários o suficiente para suprir a necessidade do software para medir lotação de hospitais.
+
+É necessário pensar em um plano melhor de crescimento. Pensar em questões como:
+* Será disponibilizado um formulário web para credenciamento de hospitais?
+* Entraremos em contato com prefeituras para saber quais são os hospitais?
+* Como será feito em cidades pequenas?
+
 **1.4. Quando ele será utilizado?**
+
+No momento em que o usuário precisar de um pronto-socorro.
 
 **1.5. Por que ele é necessário?**
 
+Atualmente as pessoas vão aos hospitais apenas considerando se gostam do atendimento ou a distância de sua localização até o estabelecimento. Porém, essas variáveis não são o suficiente para ter uma noção de se o atendimento irá demorar ou não. Com o aplicativo o usuário terá essa noção e como consequência a distribuição de pessoas entre hospitais tenderá a ser equalizada.
+
 **1.6. Como ele funcionará?**
+
+A ideia inicial do aplicativo se baseia no [Waze] (https://www.waze.com/). Usuários que estão no hospital poderão contribuir com o sistema fornecendo informações sobre hospital (lotação e tempo médio de consulta). 
+
+Com essa informação o software apresentará um Ranking de hospitais aos usuários procurando pronto-socorros, considerando as variáveis coletadas pela comunidade + distância entre o usuário e o hospital.
 
 # 2. Análise da Aplicação
 
