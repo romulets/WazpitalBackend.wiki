@@ -27,7 +27,7 @@ Atualmente as pessoas vão aos hospitais apenas considerando se gostam do atendi
 
 **1.6. Como ele funcionará?**
 
-A ideia inicial do aplicativo se baseia no [Waze] (https://www.waze.com/). Usuários que estão no hospital poderão contribuir com o sistema fornecendo informações sobre hospital (lotação e tempo médio de consulta). 
+A ideia inicial do aplicativo se baseia no [Waze](https://www.waze.com/). Usuários que estão no hospital poderão contribuir com o sistema fornecendo informações sobre hospital (lotação e tempo médio de consulta). 
 
 Com essa informação o software apresentará um Ranking de hospitais aos usuários procurando pronto-socorros, considerando as variáveis coletadas pela comunidade + distância entre o usuário e o hospital.
 
@@ -39,13 +39,17 @@ Com essa informação o software apresentará um Ranking de hospitais aos usuár
 
 **2.3. Quais são os Casos de Uso do sistema?**
 
+![General Use Cases](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Wazpital_GeneralUseCase.png)
+
 **2.4. Quais são as relações entre os Atores e Casos de Uso?**
 
 **2.5. Quais são os fluxos principais e alternativos?**
 
-#3. Análise de Domínio
+# 3. Análise de Domínio
 
 **3.1. Quais são as Classes que compõem o domínio da informação?**
+
+![Class Diagram](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Wazpital_ClassDiagram.png)
 
 **3.2. Quais são os principais atributos dessas classes?**
 
