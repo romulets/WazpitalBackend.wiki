@@ -16,4 +16,4 @@ Register
 
 Report information error
 
-![Report information error](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/activitydiagram-report_information error.png)
+![Report information error](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/usecasediagram5-report_information_error.png)
