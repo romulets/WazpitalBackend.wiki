@@ -79,6 +79,12 @@ USD 5. Report information error
 
 **3.2. Quais são os principais atributos dessas classes?**
 
+Os principais atributos estão nas classes Hospital e Rate. 
+
+Na classe Hospital os principais são averageOverflowingLevel, averageAttendanceRate e avaregeAttendanceSpeed que indicam, respectivamente, o nível médio de lotação, qualidade de atendimento e velocidade do atendimento.
+
+Na classe Rate os principais atributos são overflowingLevel, attendanceRate e attendanceSpeed que indicam, respectivamente, a nota que o Mobile User deu para o nível de lotação, qualidade de atendimento e velocidade de atendimento. Notas essas que formam o valor médio para cada hospital.
+
 **3.3. Quais são as associações entre essas classes?**
 
 **3.4. Quais são as multiplicidades das associações**
