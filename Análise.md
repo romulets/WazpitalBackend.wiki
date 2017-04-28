@@ -105,4 +105,4 @@ Hospital pode receber diversas avaliações (Rate) e essas avaliações são ref
 
 **3.5. Existem relações de herança entre essas classes?**
 
-Apenas há relação de herança nas classes referente a camada DAO do sistema.
+Apenas há relação de herança nas classes referente da camada [DAO](https://github.com/romulets/WazpitalBackend/wiki/Diagrama-de-Classes-DAO) do sistema.
