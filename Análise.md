@@ -45,6 +45,30 @@ Os atores do sistema são o Mobile User, ator principal do sistema, que avalia o
 
 **2.4. Quais são as relações entre os Atores e Casos de Uso?**
 
+USD 1.1. Maintain Hospital
+
+![UseCase 1](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/usecasediagram1-maintain_hospital.png)
+
+USD 1.2. Maintain Hospital
+
+![UseCase 1.1](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/usecasediagram1_1-maintain_hospital.png)
+
+USD 2. Maintain information errors
+
+![UseCase 2](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/usecasediagram2-maintain_information_errors.png)
+
+USD 3. Rate hospital
+
+![UseCase 3](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/usecasediagram3-rate_hospital.png)
+
+USD 4. Register
+
+![UseCase 4](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/usecasediagram4-register.png)
+
+USD 5. Report information error
+
+![UseCase 5](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/usecasediagram5-report_information_error.png)
+
 **2.5. Quais são os fluxos principais e alternativos?**
 
 # 3. Análise de Domínio
