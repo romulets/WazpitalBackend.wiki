@@ -87,6 +87,22 @@ Na classe Rate os principais atributos são overflowingLevel, attendanceRate e a
 
 **3.3. Quais são as associações entre essas classes?**
 
+As principais associações entre as classes são entre o Hospital, User e Rate. 
+
+User tem associação com Rate, que são todas as avaliações (rates) que o usuário (User) deu para determinado hospital.
+
+Rate, além da associação com User descrito acima, possui uma relação com Hospital, que indica que aquela avaliação (rate) é referente aquele Hospital.
+
 **3.4. Quais são as multiplicidades das associações**
 
+Um User pode possuir 0 (zero) ou muitas rates, já Rate pode possuir apenas 1 (um) user.
+
+Hospital pode possuir 0 (zero) ou muitas rates, já Rate pode possuir apenas 1 (um) hospital.
+
+Em outras palavras, um usuário (User) pode realizar diversas avaliações (Rate) e essa avaliação pertence apenas a esse usuário.
+
+Hospital pode receber diversas avaliações (Rate) e essas avaliações são referente apenas a 1 (um) hospital.
+
 **3.5. Existem relações de herança entre essas classes?**
+
+Apenas há relação de herança nas classes referente a camada DAO do sistema.
