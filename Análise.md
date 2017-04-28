@@ -35,7 +35,7 @@ Com essa informação o software apresentará um Ranking de hospitais aos usuár
 
 **2.1. Quais são os Atores do sistema?**
 
-Os atores do sistema são: Mobile User que é o ator principal e o Admin que será o responsável por registrar e/ou editar hospitais, além de corrigir e/ou apagar dados incorretos de hospitais já registrados.
+Os atores do sistema são o Mobile User, ator principal do sistema, que avalia os hospitais e relata erros em dados incorretos e o Admin, que será o responsável por registrar e/ou editar hospitais, além de corrigir e/ou apagar dados incorretos de hospitais já registrados.
 
 **2.2. Quais são as fronteiras do sistema?**
 
