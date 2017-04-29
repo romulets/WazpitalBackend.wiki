@@ -39,6 +39,8 @@ Os atores do sistema são o Mobile User, ator principal do sistema, que avalia o
 
 **2.2. Quais são as fronteiras do sistema?**
 
+O sistema terá fronteira com a API do Google Maps e com a API ViaCEP, uma API, assim como o nome sugere, para CEPs.
+
 **2.3. Quais são os Casos de Uso do sistema?**
 
 ![General Use Cases](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Wazpital_GeneralUseCase.png)
