@@ -108,3 +108,32 @@ Hospital pode receber diversas avaliações (Rate) e essas avaliações são ref
 **3.5. Existem relações de herança entre essas classes?**
 
 Apenas há relação de herança nas classes referente da camada [DAO](https://github.com/romulets/WazpitalBackend/wiki/Diagrama-de-Classes-DAO) do sistema.
+
+# 4. Arquitetura da Solução
+
+A arquitetura do sistema consiste na especificação da solução considerando o escopo descrito nas fases anteriores e as tecnologias a serem utilizadas.
+
+**4.1. Padrões e Nomenclatura**
+
+Especificar e exemplificar os padrões de nomenclatura de classes e métodos que serão utilizados na persistência e controle MVC. Exemplos: classes Sevlet, DAO, View, Business Controller, etc. Utilize fragmentos de código para facilitar o entendimento
+
+**4.2. Tecnologias Utilizadas**
+
+Explicar quais as tecnologias utilizadas nas camadas de Apresentação, Persistência e Banco de Dados. Indicar quais as bibliotecas utilizadas ou repositório Maven.
+
+**4.3. Diagramas de Classes e Pacotes Atualizar o diagrama de classes, introduzindo os pacotes DAO, BusinessController, etc. Inserir nos pacotes as classes e os métodos necessários.**
+
+**4.4. Diagramas de Sequência**
+
+Apresentar os diagramas de sequencia dos casos de uso mais importantes do sistema, utilizando as classes e métodos criados anteriormente.
+
+**4.5. Diagrama Entidade-Relacionamento**
+
+Apresentar o DER no modelo de dados a ser implementado.
+
+**4.6. Diagrama de Componentes**
+
+**4.7. Diagrama de Implantação**
+
+Artefatos: Diagrama de Classe (Pacotes), Diagrama de Sequência, DER, Diagrama de Componentes, Diagrama de Implantação.
+Contact GitHub API Training Shop Blog About
