@@ -131,9 +131,5 @@ Apresentar os diagramas de sequencia dos casos de uso mais importantes do sistem
 
 Apresentar o DER no modelo de dados a ser implementado.
 
-**4.6. Diagrama de Componentes**
-
-**4.7. Diagrama de Implantação**
-
 Artefatos: Diagrama de Classe (Pacotes), Diagrama de Sequência, DER, Diagrama de Componentes, Diagrama de Implantação.
 Contact GitHub API Training Shop Blog About
