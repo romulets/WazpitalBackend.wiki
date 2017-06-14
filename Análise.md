@@ -111,15 +111,23 @@ Apenas há relação de herança nas classes referente da camada [DAO](https://g
 
 # 4. Arquitetura da Solução
 
-A arquitetura do sistema consiste na especificação da solução considerando o escopo descrito nas fases anteriores e as tecnologias a serem utilizadas.
-
 **4.1. Padrões e Nomenclatura**
 
-Especificar e exemplificar os padrões de nomenclatura de classes e métodos que serão utilizados na persistência e controle MVC. Exemplos: classes Sevlet, DAO, View, Business Controller, etc. Utilize fragmentos de código para facilitar o entendimento
+O projeto utiliza como padrão:
+- Controller: [Dominio da Funcionalidade]Controller 
+  - Exemplo: UserController e HospitalController
+- DAO: [Dominio da Funcionalidade]Dao
+  - Exemplo: UserDao e HospitalDao 
+- Servlet: [Funcionalidade]Servlet
+  - Exemplo: AddHospitalServlet e ListHospitalServlet
 
 **4.2. Tecnologias Utilizadas**
-
-Explicar quais as tecnologias utilizadas nas camadas de Apresentação, Persistência e Banco de Dados. Indicar quais as bibliotecas utilizadas ou repositório Maven.
+- Para servidor web utilizamos Java Servlet;
+- Camada de persistência utilizamos JPA;
+- Banco de dados utilizamos MySQL;
+- Para apresentar mapas utilzamos o [Google Maps](https://developers.google.com/maps/documentation/android-api/?hl=pt-br);
+- Para consultar CEPs utilizamos [ViaCEP](https://viacep.com.br/)
+- Para trabalhar com json utilizamos a biblioteca [gson](https://github.com/google/gson)
 
 **4.3. Diagramas de Classes e Pacotes Atualizar o diagrama de classes, introduzindo os pacotes DAO, BusinessController, etc. Inserir nos pacotes as classes e os métodos necessários.**
 
@@ -132,4 +140,3 @@ Apresentar os diagramas de sequencia dos casos de uso mais importantes do sistem
 Apresentar o DER no modelo de dados a ser implementado.
 
 Artefatos: Diagrama de Classe (Pacotes), Diagrama de Sequência, DER, Diagrama de Componentes, Diagrama de Implantação.
-Contact GitHub API Training Shop Blog About
