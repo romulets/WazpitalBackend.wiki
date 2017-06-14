@@ -77,7 +77,7 @@ USD 5. Report information error
 
 **3.1. Quais são as Classes que compõem o domínio da informação?**
 
-![Class Diagram](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Wazpital_ClassDiagram.png)
+![Class Diagram](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Domain%20Class%20Diagram.png)
 
 **3.2. Quais são os principais atributos dessas classes?**
 
@@ -131,12 +131,32 @@ O projeto utiliza como padrão:
 
 **4.3. Diagramas de Classes e Pacotes Atualizar o diagrama de classes, introduzindo os pacotes DAO, BusinessController, etc. Inserir nos pacotes as classes e os métodos necessários.**
 
+Diagrama de Classes da Arquitetura
+![Diagrama de Classes da Arquitetura](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Architecture%20Class%20Diagram.png)
+
+Diagrama de Classes das Controllers
+![Diagrama de Classes das Controllers](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Control%20Class%20Diagram.png)
+
+Diagrama de Classes da camada DAO
+![Diagrama de Classes da camada DAO](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/DAO%20Class%20Diagram.png)
+
+Diagrama de Classes do Domínio
+![Diagrama de Classes do Domínio](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Domain%20Class%20Diagram.png)
+
+Diagrama de Classes da camada Servlet
+![Diagrama de Classes da camada Servlet](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Servlet%20Class%20Diagram.png)
+
+Diagrama de Classes do pacote HTTP
+![Diagrama de Classes do pacote HTTP](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Http%20Class%20Diagram.png)
+
 **4.4. Diagramas de Sequência**
 
-Apresentar os diagramas de sequencia dos casos de uso mais importantes do sistema, utilizando as classes e métodos criados anteriormente.
+![Add Hospital](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Sequence%20Diagram%20-%20Add%20Hospital.png)
+
+![List Hospital](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/Sequence%20Diagram%20-%20List%20Hospital.png)
 
 **4.5. Diagrama Entidade-Relacionamento**
 
-Apresentar o DER no modelo de dados a ser implementado.
+![DER](https://raw.githubusercontent.com/romulets/WazpitalBackend/master/docs/database.png)
 
 Artefatos: Diagrama de Classe (Pacotes), Diagrama de Sequência, DER, Diagrama de Componentes, Diagrama de Implantação.
